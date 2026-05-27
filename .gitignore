@@ -1,0 +1,9 @@
+/core_project/
+
+/game_dashboard/
+
+/venv/
+
+db.sqlite3
+
+manage.py
